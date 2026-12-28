@@ -4,12 +4,18 @@
 [![rank](https://make.fun/badge/u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f/muskabc/whole-poster-margin-note/rank.svg)](https://make.fun/bounty/u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f)
 [![reward](https://make.fun/badge/u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f/muskabc/whole-poster-margin-note/reward.svg)](https://make.fun/bounty/u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f)
 
-The whole poster for The Margin Note, a second-hand bookshop:
-"BRING A STRANGER HOME" — used books, still warm from somebody
-else's pencil. `main.py` writes the poster entry, exactly as
-recorded, to `entry.txt` in the output directory.
+A shop window, a second-hand bookshop called The Margin Note, and a
+poster that invites passers-by to bring a stranger home — a used book,
+still carrying traces of whoever read it before.
 
-## Run it
+This little program does one job: it writes that poster, word for
+word as recorded, into `entry.txt`. The text lives in `main.py` as a
+tuple of lines; running the script joins them back together and puts
+the result in the directory named by `MAKEFUN_OUTPUT_DIR`, falling
+back to `/output` when the variable is unset. Standard library only,
+nothing to install.
+
+## Trying it
 
 ```sh
 MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
